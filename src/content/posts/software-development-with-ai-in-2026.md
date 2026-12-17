@@ -5,13 +5,13 @@ publishedOn: 2026-12-16
 draft: true
 ---
 
-As 2026 comes to a close, I've been reflecting on how I'll remember this year. Most likely, I'll remember it as the year I built the agentic foundation for the rest of my life. I wrote dozens and dozens of skills, built my agentic dev environment, created my software factory, and set up my own personal knowledge base.
+As 2026 comes to a close, I've been reflecting on how I'll remember this year. Most likely, I'll remember it as the year I built the agentic foundation for the rest of my life: I wrote dozens and dozens of skills, built my agentic dev environment, created my software factory, and set up my own personal knowledge base.
 
-I've been blown away by what AI models can do almost every single day for over four years now. The progress we've seen this year in particular has been nothing short of staggering.
+I've been blown away by what AI models can do almost every single day for over four years now, but even by those standards, the progress we've seen this year has been nothing short of staggering.
 
-Here are a few observations about software development with AI going into 2027:
+So as we head into 2027, I thought I'd share a few observations about building software with AI.
 
-- Almost everyone can dramatically increase their productivity over time by spending just 5-10% of their time figuring out how to get more out of their agents.
+- Almost everyone can dramatically increase their productivity by setting aside just 5-10% of their time to figure out how to get more out of their agents.
 - I suspect the best engineers will all eventually craft their own agentic workflows, if they haven't already. Coding agents are too important to the future of software to let someone else decide how yours work.
 - The single most valuable commodity in the AI era is human attention. A huge part of agentic engineering is deciding when and how to involve humans.
 - Communication is more important than ever. Every word in your prompts matters. We're all wordsmiths now.

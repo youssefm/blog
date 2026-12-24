@@ -11,5 +11,9 @@ const { posts } = Astro.props;
 ---
 
 <ul>
-  {posts.map((post: Post) => <PostPreview post={post} />)}
+  {
+    posts.map((post: Post, index) => (
+      <PostPreview post={post} coverLoading={index === 0 ? "eager" : "lazy"} />
+    ))
+  }
 </ul>

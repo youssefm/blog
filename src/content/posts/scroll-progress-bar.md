@@ -2,6 +2,8 @@
 title: "Animating a progress bar with CSS scroll-driven animations"
 description: "Scroll-driven animations are an exciting new addition to CSS. In this post, we build a scroll-linked progress bar that fills up as you scroll down the page."
 publishedOn: 2023-12-31
+cover: "../../assets/covers/scroll-progress-bar.webp"
+coverAlt: "Cut-paper illustration of an unrolled scroll with a glowing progress bar two thirds full"
 ---
 
 If you're visiting this page using Chrome or another Chromium-based browser, you might notice an amber progress bar at the top of the page that grows as you read this post. This used to only be possible with Javascript but with the advent of [CSS scroll-driven animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations), we can easily achieve this effect with just CSS.

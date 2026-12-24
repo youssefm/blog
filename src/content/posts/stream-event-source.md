@@ -2,6 +2,8 @@
 title: "Async iteration of Server-sent events with stream-event-source"
 description: "Asynchronous iteration seems especially well suited for Server-sent events. In this post, we introduce a new npm package for reading SSEs through the async iteration protocol."
 publishedOn: 2023-10-21
+cover: "../../assets/covers/stream-event-source.webp"
+coverAlt: "Cut-paper illustration of a hand lifting a paper boat from a stream of boats"
 ---
 
 One of my favorite features added to Javascript in recent years is [asynchronous iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for-await...of). It allows you to take an asynchronous iterable object and have the code in your loop execute each time a Promise to fetch the next value resolves. The end result is code that looks very much like a simple `for...of` loop, and is often more readable and simpler to reason about than the alternatives.

@@ -2,6 +2,8 @@
 title: "When to upgrade open-source packages: a cost-benefit analysis"
 description: "By applying cost-benefit analysis from economics, I delve into how developers can make informed choices about upgrading dependencies in production systems."
 publishedOn: 2025-02-16
+cover: "../../assets/covers/upgrading-packages.webp"
+coverAlt: "Cut-paper illustration of a level balance scale weighing a glowing package against a stack of stones"
 ---
 
 At the end of my sophomore year at Caltech, I made the decision to forgo a career in physics and chose instead to focus my studies on computer science and economics. That was the start of my love story with the field of economics. Many people mistakenly believe that economics is limited to the study of money, but it's really much more than that. Economics is **the study of decision-making under scarcity**. That means you can apply economic thinking to many facets of life, including software development.

@@ -2,6 +2,8 @@
 title: "Reflections on software development with AI in 2026"
 description: "A few reflections on building software with agents as we head into 2027."
 publishedOn: 2026-12-17
+cover: "../../assets/covers/software-development-with-ai-in-2026.webp"
+coverAlt: "Cut-paper illustration of a man holding a glowing lantern high in a tree while small robots tend the lower branches"
 ---
 
 As 2026 comes to a close, I've been reflecting on how I'll remember this year. Most likely, it will be as the year I built the agentic foundation for the rest of my life: I wrote dozens and dozens of skills, built my agentic dev environment, created my software factory, and set up my personal knowledge base.

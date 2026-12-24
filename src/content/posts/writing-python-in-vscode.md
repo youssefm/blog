@@ -2,6 +2,8 @@
 title: "Writing Python in VS Code just got a whole lot better"
 description: "Developing Python applications in VS Code just got a lot better this week with the release of Pylance version 2022.12.21. It introduces a new option that lets you auto import user symbols, saving you time and reducing interruptions to your flow."
 publishedOn: 2022-12-11
+cover: "../../assets/covers/writing-python-in-vscode.webp"
+coverAlt: "Cut-paper illustration of a python carrying a glowing puzzle piece to a jigsaw puzzle"
 ---
 
 As you develop Python applications, one of the most common things you'll be doing is importing symbols: importing a class you want to instantiate, or a constant you want to use, or a function you want to call. If your editor isn't properly set up, this can be quite time-consuming. You have to scroll up to the top of your Python file, remember the path of the symbol you want to import, and type in an import statement:

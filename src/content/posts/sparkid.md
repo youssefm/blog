@@ -2,6 +2,8 @@
 title: "Introducing SparkID: fast, sortable, compact unique IDs"
 description: "UUIDs and nanoid are the go-to choices for generating unique IDs, but both come with tradeoffs. In this post, I introduce SparkID, a library for generating time-sortable, strictly monotonic, 21-character unique IDs in JavaScript, Python, and Rust."
 publishedOn: 2026-03-28
+cover: "../../assets/covers/sparkid.webp"
+coverAlt: "Cut-paper illustration of a flint stone throwing sparks that settle into an ordered, ascending row"
 ---
 
 If you've ever built a web application, you've almost certainly had to generate unique IDs. Maybe you needed primary keys for your database rows, or unique identifiers for API resources, or trace IDs for your logging pipeline. The two most popular choices today are UUIDs and [nanoid](https://github.com/ai/nanoid), and both get the job done. But both come with tradeoffs that have bugged me for a while. Let me explain.

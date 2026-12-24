@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/blog/:pageNumber(\\d+)",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }

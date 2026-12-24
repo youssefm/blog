@@ -1,14 +1,16 @@
 ---
-import PostPage from "components/PostPage.astro";
-import { PAGE_SIZE, getPublishedPosts } from "lib/posts";
-import { chunk } from "lib/util";
+import AboutMe from "components/AboutMe.astro";
+import PostList from "components/PostList.astro";
+import Layout from "layouts/BaseLayout.astro";
+import { getPublishedPosts } from "lib/posts";
 
 const posts = await getPublishedPosts(true);
-const pages = chunk(posts, PAGE_SIZE);
 ---
 
-<PostPage
-  posts={pages.length > 0 ? pages[0]! : []}
-  pageNumber={1}
-  pageCount={pages.length}
-/>
+<Layout
+  title="Youssef Moussaoui's blog"
+  description="Long-form chronicles of my adventures building software"
+>
+  <AboutMe />
+  <PostList posts={posts} />
+</Layout>

@@ -26,11 +26,17 @@ module.exports = {
         DEFAULT: {
           css: {
             maxWidth: "70ch",
+            "--tw-prose-invert-body": colors.stone["300"],
+            "--tw-prose-invert-links": colors.amber["400"],
+            "--tw-prose-invert-bullets": colors.amber["600"],
             h2: {
-              color: colors.amber["500"],
+              color: colors.amber["600"],
               marginTop: em(32, 20),
             },
             a: {
+              textDecorationColor: colors.amber["600"],
+              textDecorationThickness: "1px",
+              textUnderlineOffset: "4px",
               "&:hover": {
                 color: colors.amber["600"],
               },
@@ -39,7 +45,14 @@ module.exports = {
               marginTop: 0,
               marginBottom: 0,
             },
+            code: {
+              backgroundColor: colors.neutral["800"],
+              borderRadius: "0.3em",
+              padding: "0.15em 0.4em",
+              fontWeight: "500",
+            },
             pre: {
+              borderRadius: 0,
               paddingLeft: 0,
               paddingRight: 0,
             },
@@ -48,15 +61,15 @@ module.exports = {
               minWidth: "100%",
             },
             "[data-line]": {
-              paddingLeft: "1.1428571em",
-              paddingRight: "1.1428571em",
+              paddingLeft: "1.25rem",
+              paddingRight: "1.25rem",
             },
             "[data-highlighted-line]": {
               display: "inline-block",
               minWidth: "100%",
-              backgroundColor: "#c8c8ff1a",
-              borderLeft: "2px solid #2a69a9",
-              paddingLeft: "1.0178571em",
+              backgroundColor: "#d977062e",
+              borderLeft: `3px solid ${colors.amber["600"]}`,
+              paddingLeft: "calc(1.25rem - 3px)",
             },
             "p > img": {
               marginLeft: "auto",
@@ -70,15 +83,9 @@ module.exports = {
               marginTop: em(44, 30),
             },
             pre: {
+              borderRadius: 0,
               paddingLeft: 0,
               paddingRight: 0,
-            },
-            "[data-line]": {
-              paddingLeft: "2.6428571em",
-              paddingRight: "2.6428571em",
-            },
-            "[data-highlighted-line]": {
-              paddingLeft: "2.5178571em",
             },
           },
         },

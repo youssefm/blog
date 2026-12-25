@@ -6,6 +6,31 @@ html {
   scrollbar-gutter: stable;
 }
 
+/* Covers and titles share a view-transition-name between the list and the post. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-group(*) {
+    animation-duration: 0.45s;
+  }
+}
+
+@layer components {
+  figure[data-rehype-pretty-code-figure] {
+    @apply overflow-hidden rounded-lg border border-neutral-700;
+  }
+
+  .code-header {
+    @apply flex justify-between px-5 py-2 border-b border-neutral-800 bg-[#0b0b0b] text-sm text-neutral-400;
+  }
+
+  .code-header button {
+    @apply text-neutral-300 hover:text-amber-600;
+  }
+}
+
 @supports (animation-timeline: scroll()) {
   @keyframes scaleProgress {
     from {
@@ -21,16 +46,10 @@ html {
     top: 0;
     left: 0;
     right: 0;
-    height: 8px;
+    height: 3px;
     animation: scaleProgress linear;
     animation-timeline: scroll();
     transform-origin: left;
-    background-color: theme("colors.amber.700");
-  }
-
-  @media (min-width: 1280px) {
-    .progress-bar {
-      height: 12px;
-    }
+    background-color: theme("colors.amber.600");
   }
 }

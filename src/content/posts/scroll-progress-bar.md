@@ -33,11 +33,11 @@ If you're visiting this page using Chrome or another Chromium-based browser, you
     top: 0;
     left: 0;
     right: 0;
-    height: 12px;
+    height: 3px;
     animation: scaleProgress linear;
     animation-timeline: scroll();
     transform-origin: left;
-    background-color: #b45309;
+    background-color: #d97706;
   }
 }
 ```
@@ -52,12 +52,12 @@ Let's start by positioning our progress bar:
   top: 0;
   left: 0;
   right: 0;
-  height: 12px;
+  height: 3px;
   ...
 }
 ```
 
-We're fixing the progress bar at the top of our viewport and giving it a height of 12 pixels. Next, let's look at the animation:
+We're fixing the progress bar at the top of our viewport and giving it a height of 3 pixels. Next, let's look at the animation:
 
 ```css {1-8,12-14}
 @keyframes scaleProgress {

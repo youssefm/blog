@@ -9,7 +9,7 @@ Read the whole post, then choose one concrete visual metaphor for its main idea.
 - Use one large focal subject with a clear silhouette. It has to read at 224px wide, and small dark details disappear at that size.
 - Check what the image implies against what the post says. The scale on the package upgrade cover is level because the post argues that the answer depends.
 - Avoid text, code, logos, and screenshots.
-- Keep important details away from the top and bottom edges, which social platforms crop slightly.
+- Keep important details away from the top and bottom edges, which social platforms and the newest post on the home page crop slightly.
 - If a figure represents the author, he is a man with short, slightly tousled dark hair.
 
 If the metaphor isn't obvious, offer Youssef two or three options before generating.
@@ -72,6 +72,6 @@ cover: "../../assets/covers/<slug>.webp"
 coverAlt: "Cut-paper illustration of ..."
 ```
 
-The post page, listing card, and social preview all use `cover`, and the build creates the smaller sizes. Run `npm run build`, then check the home page and the post at phone (390px) and desktop widths.
+The post page, listing card, previous and next links, and social preview all use `cover`, and the build creates the smaller sizes. Run `npm run build`, then check the home page and the post at phone (390px) and desktop widths.
 
 Finally, add the new subject to the table above.

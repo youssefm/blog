@@ -13,7 +13,7 @@ const { posts } = Astro.props;
 <ul>
   {
     posts.map((post: Post, index) => (
-      <PostPreview post={post} coverLoading={index === 0 ? "eager" : "lazy"} />
+      <PostPreview post={post} featured={index === 0} />
     ))
   }
 </ul>

@@ -1,26 +1,40 @@
 ---
 import { getCollection } from "astro:content";
 import PostLayout from "layouts/PostLayout.astro";
+import { getPublishedPosts } from "lib/posts";
 import type { Post } from "lib/type";
 
 export async function getStaticPaths() {
   const blogEntries = await getCollection("posts");
-  return blogEntries.map((entry) => ({
-    params: { slug: entry.slug },
-    props: { entry },
-  }));
+  const publishedPosts = await getPublishedPosts();
+  return blogEntries.map((entry) => {
+    const index = publishedPosts.findIndex((post) => post.slug === entry.slug);
+    const isPublished = index !== -1;
+    return {
+      params: { slug: entry.slug },
+      props: {
+        entry,
+        previousPost: isPublished ? publishedPosts[index - 1] : undefined,
+        nextPost: isPublished ? publishedPosts[index + 1] : undefined,
+      },
+    };
+  });
 }
 
 export interface Props {
   entry: Post;
+  previousPost: Post | undefined;
+  nextPost: Post | undefined;
 }
 
-const { entry } = Astro.props;
+const { entry, previousPost, nextPost } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await entry.render();
 ---
 
 <PostLayout
-  frontmatter={entry.data}
+  post={entry}
+  previousPost={previousPost}
+  nextPost={nextPost}
   minutesToRead={remarkPluginFrontmatter.minutesToRead}
 >
   <Content />

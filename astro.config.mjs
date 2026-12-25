@@ -8,10 +8,12 @@ import rehypeKatex from "rehype-katex";
 import rehypePrettyCode from "rehype-pretty-code";
 import remarkMath from "remark-math";
 
+import { rehypeCodeHeader } from "./src/plugins/code-header";
 import { remarkReadingTime } from "./src/plugins/reading-time";
 
 const prettyCodeOptions = {
   theme: JSON.parse(fs.readFileSync("./themes/darkly-color-theme.json")),
+  defaultLang: { block: "plaintext" },
 };
 
 // https://astro.build/config
@@ -29,6 +31,7 @@ export default defineConfig({
         },
       ],
       [rehypePrettyCode, prettyCodeOptions],
+      rehypeCodeHeader,
       rehypeKatex,
     ],
     remarkPlugins: [remarkMath, remarkReadingTime],

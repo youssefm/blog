@@ -1,0 +1,62 @@
+---
+import meImage from "assets/me.jpg";
+import { Image } from "astro:assets";
+import type { Post } from "lib/type";
+
+export interface Props {
+  previousPost: Post | undefined;
+  nextPost: Post | undefined;
+}
+
+const { previousPost, nextPost } = Astro.props;
+const links = [
+  { label: "Previous post", post: previousPost, column: "sm:col-start-1" },
+  { label: "Next post", post: nextPost, column: "sm:col-start-2" },
+];
+---
+
+<footer class="max-w-[78ch] mx-auto pt-8 border-t border-neutral-700">
+  <div class="flex items-center gap-5">
+    <Image
+      src={meImage}
+      alt=""
+      width="64"
+      height="64"
+      densities={[1, 2]}
+      format="webp"
+      class="shrink-0 rounded-full"
+    />
+    <div>
+      <div class="font-bold">Youssef Moussaoui</div>
+      <div class="text-neutral-400 text-sm">
+        Member of the technical staff at Microsoft AI, based in Palo Alto.
+      </div>
+    </div>
+  </div>
+  <nav aria-label="More posts" class="grid gap-8 mt-10 sm:grid-cols-2 sm:gap-6">
+    {
+      links.map(
+        ({ label, post, column }) =>
+          post && (
+            <a href={`/posts/${post.slug}`} class:list={["group", column]}>
+              {post.data.cover && (
+                <Image
+                  src={post.data.cover}
+                  alt=""
+                  widths={[400, 800]}
+                  sizes="(min-width: 768px) 380px, (min-width: 640px) 50vw, calc(100vw - 2rem)"
+                  format="webp"
+                  loading="lazy"
+                  class="block w-full h-auto mb-3 rounded-lg"
+                />
+              )}
+              <div class="text-neutral-400 text-sm">{label}</div>
+              <div class="mt-1 text-lg font-bold leading-snug tracking-tight text-amber-600 group-hover:text-amber-650">
+                {post.data.title}
+              </div>
+            </a>
+          ),
+      )
+    }
+  </nav>
+</footer>

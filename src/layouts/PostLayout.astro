@@ -1,17 +1,21 @@
 ---
 import signature from "assets/signature.png";
 import { Image } from "astro:assets";
+import PostFooter from "components/PostFooter.astro";
 import type { Post } from "lib/type";
 import { formatPublishedOn } from "lib/util";
 
 import BaseLayout from "./BaseLayout.astro";
 
 export interface Props {
-  frontmatter: Post["data"];
+  post: Post;
+  previousPost: Post | undefined;
+  nextPost: Post | undefined;
   minutesToRead: number;
 }
 
-const { frontmatter, minutesToRead } = Astro.props;
+const { post, previousPost, nextPost, minutesToRead } = Astro.props;
+const frontmatter = post.data;
 ---
 
 <BaseLayout
@@ -32,6 +36,7 @@ const { frontmatter, minutesToRead } = Astro.props;
         </div>
         <h1
           class="text-3xl font-extrabold tracking-tight text-amber-600 sm:text-5xl sm:leading-14 max-w-[23ch]"
+          style={`view-transition-name: title-${post.slug}`}
         >
           {frontmatter.title}
         </h1>
@@ -48,6 +53,7 @@ const { frontmatter, minutesToRead } = Astro.props;
           loading="eager"
           fetchpriority="high"
           class="block w-full h-auto max-w-[720px] mx-auto mt-8 rounded-lg"
+          style={`view-transition-name: cover-${post.slug}`}
         />
       )
     }
@@ -66,7 +72,8 @@ const { frontmatter, minutesToRead } = Astro.props;
       />
     </div>
   </article>
-  <div class="max-w-[78ch] mx-auto mt-5 mb-10">
+  <PostFooter previousPost={previousPost} nextPost={nextPost} />
+  <div class="max-w-[78ch] mx-auto mt-14 mb-10">
     <script
       src="https://giscus.app/client.js"
       data-repo="youssefm/blog"
@@ -78,9 +85,13 @@ const { frontmatter, minutesToRead } = Astro.props;
       data-reactions-enabled="1"
       data-emit-metadata="0"
       data-input-position="bottom"
-      data-theme="dark"
+      data-theme="noborder_gray"
       data-lang="en"
       crossorigin="anonymous"
       async></script>
   </div>
 </BaseLayout>
+
+<script>
+  import "lib/copy-code";
+</script>

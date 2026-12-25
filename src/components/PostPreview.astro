@@ -6,32 +6,43 @@ import { formatPublishedOn } from "lib/util";
 
 export interface Props {
   post: Post;
-  coverLoading: "eager" | "lazy";
+  featured: boolean;
 }
 
-const { post, coverLoading } = Astro.props;
+const { post, featured } = Astro.props;
 const { remarkPluginFrontmatter } = await post.render();
 ---
 
 <li
-  class="py-8 sm:py-12 flex flex-col gap-6 sm:flex-row-reverse sm:items-start sm:justify-between sm:gap-8 border-t border-neutral-700"
+  class:list={[
+    "py-8 sm:py-12 flex flex-col gap-6 sm:gap-8 border-t border-neutral-700",
+    !featured && "sm:flex-row-reverse sm:items-start sm:justify-between",
+  ]}
 >
   {
     post.data.cover && (
       <a
         href={`/posts/${post.slug}`}
-        class="block sm:w-56 xl:w-80 sm:shrink-0"
+        class:list={["block", !featured && "sm:w-56 xl:w-80 sm:shrink-0"]}
         aria-hidden="true"
         tabindex="-1"
       >
         <Image
           src={post.data.cover}
           alt=""
-          widths={[320, 640, 960, 1200]}
-          sizes="(min-width: 1280px) 320px, (min-width: 640px) 224px, calc(100vw - 2rem)"
+          widths={[320, 640, 960, 1360]}
+          sizes={
+            featured
+              ? "(min-width: 1280px) 976px, (min-width: 768px) 720px, calc(100vw - 2rem)"
+              : "(min-width: 1280px) 320px, (min-width: 640px) 224px, calc(100vw - 2rem)"
+          }
           format="webp"
-          loading={coverLoading}
-          class="block w-full h-auto rounded-lg"
+          loading={featured ? "eager" : "lazy"}
+          class:list={[
+            "block w-full h-auto rounded-lg",
+            featured && "sm:aspect-[21/10] sm:object-cover",
+          ]}
+          style={`view-transition-name: cover-${post.slug}`}
         />
       </a>
     )
@@ -39,7 +50,11 @@ const { remarkPluginFrontmatter } = await post.render();
   <div class="space-y-6 min-w-0">
     <div>
       <h2
-        class="text-amber-600 text-2xl font-bold tracking-tight hover:text-amber-650"
+        class:list={[
+          "w-fit text-amber-600 text-2xl font-bold tracking-tight hover:text-amber-650",
+          featured && "sm:text-4xl",
+        ]}
+        style={`view-transition-name: title-${post.slug}`}
       >
         <a href={`/posts/${post.slug}`}>{post.data.title}</a>
       </h2>

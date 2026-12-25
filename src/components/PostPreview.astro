@@ -42,7 +42,6 @@ const { remarkPluginFrontmatter } = await post.render();
             "block w-full h-auto rounded-lg",
             featured && "sm:aspect-[21/10] sm:object-cover",
           ]}
-          style={`view-transition-name: cover-${post.slug}`}
         />
       </a>
     )
@@ -54,7 +53,6 @@ const { remarkPluginFrontmatter } = await post.render();
           "w-fit text-amber-600 text-2xl font-bold tracking-tight hover:text-amber-650",
           featured && "sm:text-4xl",
         ]}
-        style={`view-transition-name: title-${post.slug}`}
       >
         <a href={`/posts/${post.slug}`}>{post.data.title}</a>
       </h2>

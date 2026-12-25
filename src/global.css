@@ -6,17 +6,6 @@ html {
   scrollbar-gutter: stable;
 }
 
-/* Covers and titles share a view-transition-name between the list and the post. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
-  }
-
-  ::view-transition-group(*) {
-    animation-duration: 0.45s;
-  }
-}
-
 @layer components {
   figure[data-rehype-pretty-code-figure] {
     @apply overflow-hidden rounded-lg border border-neutral-700;

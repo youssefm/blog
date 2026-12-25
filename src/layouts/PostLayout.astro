@@ -36,7 +36,6 @@ const frontmatter = post.data;
         </div>
         <h1
           class="text-3xl font-extrabold tracking-tight text-amber-600 sm:text-5xl sm:leading-14 max-w-[23ch]"
-          style={`view-transition-name: title-${post.slug}`}
         >
           {frontmatter.title}
         </h1>
@@ -53,7 +52,6 @@ const frontmatter = post.data;
           loading="eager"
           fetchpriority="high"
           class="block w-full h-auto max-w-[720px] mx-auto mt-8 rounded-lg"
-          style={`view-transition-name: cover-${post.slug}`}
         />
       )
     }

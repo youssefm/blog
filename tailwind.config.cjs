@@ -27,14 +27,15 @@ module.exports = {
           css: {
             maxWidth: "70ch",
             "--tw-prose-invert-body": colors.stone["300"],
-            "--tw-prose-invert-links": colors.amber["400"],
+            "--tw-prose-invert-links": "#e0b17a",
             "--tw-prose-invert-bullets": colors.amber["600"],
             h2: {
               color: colors.amber["600"],
               marginTop: em(32, 20),
             },
             a: {
-              textDecorationColor: colors.amber["600"],
+              fontWeight: "inherit",
+              textDecorationColor: "#e0b17a59",
               textDecorationThickness: "1px",
               textUnderlineOffset: "4px",
               "&:hover": {

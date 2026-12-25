@@ -42,10 +42,6 @@ module.exports = {
                 color: colors.amber["600"],
               },
             },
-            li: {
-              marginTop: 0,
-              marginBottom: 0,
-            },
             code: {
               backgroundColor: colors.neutral["800"],
               borderRadius: "0.3em",

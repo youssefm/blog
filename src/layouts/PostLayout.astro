@@ -1,7 +1,7 @@
 ---
 import signature from "assets/signature.png";
 import { Image } from "astro:assets";
-import PostFooter from "components/PostFooter.astro";
+import PostNavigation from "components/PostNavigation.astro";
 import type { Post } from "lib/type";
 import { formatPublishedOn } from "lib/util";
 
@@ -72,7 +72,7 @@ const frontmatter = post.data;
       />
     </div>
   </article>
-  <PostFooter previousPost={previousPost} nextPost={nextPost} />
+  <PostNavigation previousPost={previousPost} nextPost={nextPost} />
   <div class="max-w-[78ch] mx-auto mt-14 mb-10">
     <script
       src="https://giscus.app/client.js"

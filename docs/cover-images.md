@@ -28,11 +28,11 @@ Subjects used so far:
 | --- | --- |
 | `scroll-progress-bar` | A large dark charcoal paper scroll unrolling from left to right, with one bold glowing amber progress band across it, filled two thirds of the way. |
 | `software-development-with-ai-in-2026` | A lone person sitting high in the crown of a great branching tree, holding a small amber lantern and looking out, while a few small simple robots tend the lower branches. (Made with an earlier version of the style block, then edited to make the person a man with short dark hair.) |
-| `solving-django-race-conditions` | Two hands, one from the left and one from the right, each gripping opposite ends of the same single large key in a tense tug-of-war. |
+| `solving-django-race-conditions` | Two dark charcoal paper hands edged in amber, one reaching in from the left and one from the right, each with exactly four fingers and one thumb, straining toward one small solid amber key in the wide gap between them, neither hand touching it yet. The key is much smaller than either hand, with a crisp clear silhouette against plain dark paper and only a soft glow, no starburst, no rays. |
 | `sparkid` | A large faceted flint stone made of flat paper shapes, throwing off sparks that settle into one ascending, evenly spaced row of identical paper diamonds. |
 | `stream-event-source` | A wide stream winding down from distant hills, carrying a line of evenly spaced folded paper boats, with one hand lifting the nearest glowing amber boat. (Then edited to remove cutouts that looked like eyes.) |
-| `transferring-cookies` | One large round chocolate chip cookie crossing a simple bridge from a doorway on the left to a different doorway on the right. |
-| `upgrading-packages` | A large balance scale weighing one glowing amber package on the left pan against a stack of dark stone weights on the right pan. (Then edited to level the scale.) |
+| `transferring-cookies` | One large round amber chocolate chip cookie leaping in an arc from an open dark charcoal paper cookie jar on the left into a second, differently shaped open cookie jar on the right. |
+| `upgrading-packages` | A large balance scale weighing one glowing amber package on the left pan against a stack of dark stone weights on the right pan. (Then edited to level the scale, and again to shrink it to about two thirds of its size.) |
 | `writing-python-in-vscode` | A large friendly python snake curving around a dark jigsaw puzzle and carrying one glowing amber puzzle piece to the single empty gap. |
 
 ## 3. Generate it
